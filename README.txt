@@ -7,12 +7,16 @@ HOW TO VIEW
 3. Use the top navigation to move between separate pages.
 
 PAGES
-- index.html: Creative landing page
+- index.html: Creative landing page with personal portrait
 - projects.html: Project portfolio with category filters
-- experience.html: Internship timeline
-- education.html: Academic background
+- journey.html: Centered alternating Experience and Education timeline
 - skills.html: Technical and soft skills
+- resume.html: Original PDF resume preview, download, and full-view
 - contact.html: Email, phone and LinkedIn links
+
+ASSETS
+- assets/ChatGPT Image Sep 27, 2026, 07_18_39 PM.png: Personal portrait displayed on index.html
+- assets/Resume Riya Bhamare.pdf: Original resume PDF embedded and linked on resume.html
 
 CUSTOMIZATION
 - Edit styles.css to change colours and typography.
